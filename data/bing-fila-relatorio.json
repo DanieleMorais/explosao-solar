@@ -1,5 +1,5 @@
 {
- "quando": "2026-11-28T17:38:49.999Z",
+ "quando": "2026-11-29T17:58:36.923Z",
  "sites": [
   {
    "site": "https://agenciafadamadrinha.com/",
@@ -94,9 +94,9 @@
   },
   {
    "site": "https://cristalleads.com.br/",
-   "enviadas": 0,
+   "enviadas": 11,
    "faltam": 0,
-   "no_mapa": 962,
+   "no_mapa": 973,
    "erro": null
   },
   {
@@ -166,7 +166,7 @@
    "site": "https://www.dinheironodiaadia.com/",
    "enviadas": 15,
    "faltam": 0,
-   "no_mapa": 776,
+   "no_mapa": 791,
    "erro": null
   }
  ]
