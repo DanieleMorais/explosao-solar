@@ -1,7 +1,7 @@
 {
-  "checadoEm": "2026-12-02T16:13:44.329Z",
+  "checadoEm": "2026-12-03T18:17:43.071Z",
   "total": 36,
-  "comProblema": 3,
+  "comProblema": 2,
   "sites": [
     {
       "id": "explosao-solar",
@@ -10,8 +10,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 1659,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1816,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "universidade-fada-madrinha",
@@ -20,8 +20,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 1437,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1263,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "app-da-aluna",
@@ -30,8 +30,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 474,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 672,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "agencia-fada-madrinha",
@@ -40,20 +40,18 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 965,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 468,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "comunidade-fada-madrinha",
       "nome": "Comunidade Fada Madrinha",
       "url": "https://comunidadefadamadrinha.com",
-      "status": "PROBLEMA",
-      "problemas": [
-        "site lento (11.8s para responder)"
-      ],
+      "status": "OK",
+      "problemas": [],
       "notas": [],
-      "ms": 11817,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1915,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "dinheiro-no-dia-a-dia",
@@ -62,8 +60,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 371,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 390,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "o-mundo-da-ia",
@@ -72,8 +70,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 508,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 661,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "universo-animes",
@@ -82,8 +80,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 499,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 482,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "we-love-animes",
@@ -92,8 +90,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 450,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 832,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "pisco-cocina-y-bar",
@@ -102,8 +100,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 1355,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 2291,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "canto-do-macuco",
@@ -112,8 +110,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 945,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1014,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "restaurante-ia",
@@ -122,8 +120,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 793,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 468,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "cristal-leads",
@@ -132,8 +130,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 888,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1040,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "cristal-trends",
@@ -142,8 +140,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 389,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1150,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "cristal-hunter",
@@ -152,8 +150,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 633,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1198,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "arcane",
@@ -162,8 +160,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 217,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 303,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "arcane-api",
@@ -172,8 +170,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 492,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 723,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "imagia",
@@ -182,8 +180,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 655,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1277,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "i-love-music",
@@ -192,8 +190,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 620,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1175,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "encena",
@@ -202,8 +200,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 973,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1271,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "apice",
@@ -212,8 +210,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 502,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 771,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "visionscore-ai",
@@ -222,8 +220,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 637,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1027,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "fada-captura",
@@ -232,8 +230,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 637,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 432,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "painel-seo",
@@ -242,8 +240,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 726,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 1494,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "help-empresarial",
@@ -252,8 +250,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 236,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 387,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "fada-reputacao",
@@ -262,8 +260,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 544,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 499,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "isernhagen-sistemas",
@@ -272,8 +270,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 319,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 217,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "gazofilacio-ipb",
@@ -282,8 +280,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 107,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 145,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "login-tec",
@@ -292,8 +290,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 388,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 175,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "doce-acai",
@@ -302,8 +300,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 425,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 329,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "fada-rotas-yeimi",
@@ -314,8 +312,8 @@
         "site fora do ar (HTTP 402)"
       ],
       "notas": [],
-      "ms": 238,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 62,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "to-com-fome-express",
@@ -326,8 +324,8 @@
         "site fora do ar (HTTP 402)"
       ],
       "notas": [],
-      "ms": 240,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 105,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "imagens-do-blog",
@@ -336,8 +334,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 96,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 157,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "gestao-pro-x-site-de-venda",
@@ -346,8 +344,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 448,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 350,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "gestao-pro-x-painel-do-restaurante",
@@ -356,8 +354,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 675,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 464,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     },
     {
       "id": "gestao-pro-x-painel-admin",
@@ -366,8 +364,8 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ms": 687,
-      "checadoEm": "2026-12-02T16:13:44.329Z"
+      "ms": 552,
+      "checadoEm": "2026-12-03T18:17:43.071Z"
     }
   ],
   "robos": [
@@ -379,17 +377,17 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ultimoArtigo": "2026-12-02T09:21:08.350-03:00",
+      "ultimoArtigo": "2026-12-03T13:38:12.453-03:00",
       "diasSemPublicar": 0,
-      "tituloUltimo": "Celular Seguro: como bloquear o celular roubado",
-      "totalArtigos": 789,
+      "tituloUltimo": "Anuidade do cartão: como pedir isenção e negociar",
+      "totalArtigos": 804,
       "ultimaExecucao": {
         "conclusao": "success",
-        "quando": "2026-12-02T09:48:07Z",
-        "url": "https://github.com/DanieleMorais/dinheiro-no-dia-a-dia-auto/actions/runs/46854655756"
+        "quando": "2026-12-03T14:10:10Z",
+        "url": "https://github.com/DanieleMorais/dinheiro-no-dia-a-dia-auto/actions/runs/47123605016"
       },
       "estadoWorkflow": "active",
-      "checadoEm": "2026-12-02T16:15:09.642Z"
+      "checadoEm": "2026-12-03T18:19:06.934Z"
     },
     {
       "id": "robo-do-o-mundo-da-ia",
@@ -399,17 +397,17 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ultimoArtigo": "2026-12-02T10:47:36.393-03:00",
+      "ultimoArtigo": "2026-12-03T15:16:33.310-03:00",
       "diasSemPublicar": 0,
-      "tituloUltimo": "Do Zero ao Lucro: Como Criar sua Loja com IA em 2024",
-      "totalArtigos": 3273,
+      "tituloUltimo": "Notion AI: Organize sua vida com inteligência",
+      "totalArtigos": 3294,
       "ultimaExecucao": {
         "conclusao": "success",
-        "quando": "2026-12-02T11:37:02Z",
-        "url": "https://github.com/DanieleMorais/o-mundo-da-ia-auto/actions/runs/46872966031"
+        "quando": "2026-12-03T15:40:18Z",
+        "url": "https://github.com/DanieleMorais/o-mundo-da-ia-auto/actions/runs/47141341333"
       },
       "estadoWorkflow": "active",
-      "checadoEm": "2026-12-02T16:15:11.693Z"
+      "checadoEm": "2026-12-03T18:19:08.787Z"
     },
     {
       "id": "robo-do-universo-animes",
@@ -419,17 +417,17 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ultimoArtigo": "2026-12-02T12:18:36.084-03:00",
+      "ultimoArtigo": "2026-12-03T13:21:24.623-03:00",
       "diasSemPublicar": 0,
-      "tituloUltimo": "Jujutsu Kaisen: O Guia Definitivo para Entrar no Mundo das Maldições",
-      "totalArtigos": 3195,
+      "tituloUltimo": "Animes que superaram seus mangás: quando a adaptação brilha",
+      "totalArtigos": 3207,
       "ultimaExecucao": {
         "conclusao": "success",
-        "quando": "2026-12-02T07:27:49Z",
-        "url": "https://github.com/DanieleMorais/o-universo-dos-animes-auto/actions/runs/46832841651"
+        "quando": "2026-12-03T12:12:23Z",
+        "url": "https://github.com/DanieleMorais/o-universo-dos-animes-auto/actions/runs/47103328661"
       },
       "estadoWorkflow": "active",
-      "checadoEm": "2026-12-02T16:15:13.363Z"
+      "checadoEm": "2026-12-03T18:19:10.796Z"
     },
     {
       "id": "robo-do-we-love-animes",
@@ -439,17 +437,17 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ultimoArtigo": "2026-12-02T13:14:16.576-03:00",
+      "ultimoArtigo": "2026-12-03T14:00:25.804-03:00",
       "diasSemPublicar": 0,
-      "tituloUltimo": "The Ultimate Power Showdown: Anime’s Strongest Characters Ranked",
-      "totalArtigos": 3401,
+      "tituloUltimo": "The Best Female Protagonists in Anime",
+      "totalArtigos": 3421,
       "ultimaExecucao": {
         "conclusao": "success",
-        "quando": "2026-12-02T00:09:16Z",
-        "url": "https://github.com/DanieleMorais/we-love-anime-auto/actions/runs/46776349285"
+        "quando": "2026-12-02T23:05:15Z",
+        "url": "https://github.com/DanieleMorais/we-love-anime-auto/actions/runs/46991303731"
       },
       "estadoWorkflow": "active",
-      "checadoEm": "2026-12-02T16:15:14.895Z"
+      "checadoEm": "2026-12-03T18:19:12.298Z"
     },
     {
       "id": "robo-do-explosao-solar",
@@ -459,21 +457,27 @@
       "status": "OK",
       "problemas": [],
       "notas": [],
-      "ultimoArtigo": "2026-12-02T11:29:43.189Z",
+      "ultimoArtigo": "2026-12-03T15:28:15.479Z",
       "diasSemPublicar": 0,
       "tituloUltimo": "",
       "totalArtigos": 1134,
       "ultimaExecucao": {
         "conclusao": "success",
-        "quando": "2026-12-02T08:31:16Z",
-        "url": "https://github.com/DanieleMorais/explosao-solar/actions/runs/46842036604"
+        "quando": "2026-12-03T13:07:58Z",
+        "url": "https://github.com/DanieleMorais/explosao-solar/actions/runs/47112530985"
       },
       "estadoWorkflow": "active",
-      "checadoEm": "2026-12-02T16:15:18.148Z"
+      "checadoEm": "2026-12-03T18:19:15.219Z"
     }
   ],
   "robosComProblema": 0,
   "historico": [
+    {
+      "site": "Comunidade Fada Madrinha",
+      "tipo": "conserto",
+      "descricao": "voltou ao normal",
+      "quando": "2026-12-03T18:17:43.071Z"
+    },
     {
       "site": "Comunidade Fada Madrinha",
       "tipo": "erro",
@@ -1666,12 +1670,6 @@
       "site": "Robô do We Love Animes",
       "tipo": "erro",
       "descricao": "parou de publicar: último artigo há 28 dias (o esperado é no máximo 2)",
-      "quando": "2026-10-30T19:44:30.638Z"
-    },
-    {
-      "site": "Robô do We Love Animes",
-      "tipo": "conserto",
-      "descricao": "resolvido: parou de publicar: último artigo há 27 dias (o esperado é no máximo 2)",
       "quando": "2026-10-30T19:44:30.638Z"
     }
   ]
