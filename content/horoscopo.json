@@ -1,66 +1,66 @@
 {
-  "data": "2026-12-05",
-  "dataFmt": "5 de dezembro de 2026",
+  "data": "2026-12-06",
+  "dataFmt": "6 de dezembro de 2026",
   "signos": {
     "aries": {
-      "geral": "Hoje a sua energia está mais focada em equilibrar desejos internos com as demandas externas, trazendo clareza nas escolhas. Uma leve brisa de otimismo ajuda a superar a sensação de pressa que costuma acompanhar este signo.",
-      "amor": "Se estiver em um relacionamento, é um bom momento para conversar sobre pequenos detalhes que costumam passar despercebidos; quem está solteiro pode sentir uma atração inesperada ao revisitar velhos círculos de amizade.",
-      "trabalho": "Projetos que exigem atenção aos detalhes vão progredir bem, especialmente se você delegar tarefas que antes mantinha para si. Cuidado com gastos impulsivos ao final do dia."
+      "geral": "A energia do dia traz um impulso inesperado de coragem, mas também pede cautela nas decisões rápidas. Aproveite a motivação para iniciar projetos, mas revise os detalhes antes de avançar.",
+      "amor": "Um gesto sincero pode abrir portas; seja transparente com seus sentimentos.",
+      "trabalho": "A iniciativa será notada pelos superiores, porém evite prometer entregas que ainda não estão consolidadas."
     },
     "touro": {
-      "geral": "A estabilidade que você busca se manifesta em pequenos momentos de conforto, como um café tranquilo ou uma conversa sincera. A intuição está afinada para perceber oportunidades que parecem rotineiras.",
-      "amor": "A conexão emocional se aprofunda ao compartilhar rotinas simples; quem está solteiro pode encontrar alguém em ambientes de trabalho ou estudo. Evite pressionar demais o parceiro com expectativas de mudança rápida.",
-      "trabalho": "Sua persistência rende frutos: tarefas que estavam estagnadas ganham novo impulso. Avalie investimentos de médio prazo, mas só após analisar bem os números."
+      "geral": "A estabilidade que você costuma buscar se manifesta em pequenos momentos de tranquilidade. É um bom dia para cuidar da sua saúde física e mental.",
+      "amor": "Conexões antigas podem ressurgir; dê espaço para conversas sem pressa.",
+      "trabalho": "Foque em tarefas que exigem paciência; a consistência trará reconhecimento a longo prazo."
     },
     "gemeos": {
-      "geral": "Sua mente está em alta velocidade, pulando de ideia em ideia, mas hoje há espaço para organizar esse turbilhão interno. Um momento de pausa ajudará a transformar curiosidade em ação concreta.",
-      "amor": "Conversas leves podem se transformar em revelações importantes; quem está em um relacionamento descubra novos interesses em comum. Solteiros podem sentir uma atração por alguém que compartilhe hobbies intelectuais.",
-      "trabalho": "A versatilidade será sua aliada: aproveite para assumir tarefas que exigem comunicação clara. Cuidado para não dispersar energia em múltiplas frentes ao mesmo tempo."
+      "geral": "Sua curiosidade está em alta, impulsionando conversas interessantes e novas ideias. Cuidado para não dispersar energia em muitas frentes ao mesmo tempo.",
+      "amor": "Um papo leve pode revelar afinidades inesperadas; escute mais do que fala.",
+      "trabalho": "Projetos que exigem comunicação fluida avançam bem, mas delegue o que não for essencial para evitar sobrecarga."
     },
     "cancer": {
-      "geral": "A sensibilidade está em alta, permitindo que você perceba nuances nas relações ao seu redor. Um abraço ou gesto de carinho pode mudar o clima do dia para melhor.",
-      "amor": "É hora de expressar sentimentos guardados; quem está em parceria pode surpreender o outro com um gesto inesperado. Solteiros podem encontrar alguém em ambientes domésticos ou familiares.",
-      "trabalho": "Sua empatia ajuda a mediar conflitos no trabalho, criando um ambiente mais harmonioso. Foque em organizar documentos ou projetos que exigem atenção aos detalhes, evitando decisões precipitadas."
+      "geral": "O dia pede um olhar interno; sentimentos profundos podem surgir e necessitar de acolhimento. Reserve um tempo para recarregar as emoções.",
+      "amor": "A vulnerabilidade será bem recebida; compartilhe o que sente sem medo de julgamento.",
+      "trabalho": "Priorize ambientes que ofereçam suporte emocional; colaborações empáticas renderão melhores resultados."
     },
     "leao": {
-      "geral": "A confiança natural do leão brilha, mas hoje é preciso temperar o entusiasmo com humildade para evitar atritos. Use sua presença para inspirar, não para dominar.",
-      "amor": "Gestos grandiosos podem ser bem recebidos, desde que acompanhados de sinceridade; quem está solteiro pode atrair alguém que admira sua autenticidade. Em casal, valorize pequenos gestos de carinho.",
-      "trabalho": "Lidere com exemplo e reconheça o esforço da equipe; isso abrirá portas para projetos mais ambiciosos. Cuidado com gastos excessivos em itens de luxo que prometem status, mas não trazem retorno imediato."
+      "geral": "Sua presença natural brilha, atraindo olhares e oportunidades. Use essa luz para inspirar, mas lembre-se de ouvir também.",
+      "amor": "Um elogio sincero pode reacender a chama; mostre interesse genuíno nas pequenas coisas do parceiro.",
+      "trabalho": "Liderar com entusiasmo trará resultados, porém delegue tarefas para não sobrecarregar sua energia."
     },
     "virgem": {
-      "geral": "A praticidade de Virgem está em alta, permitindo que você resolva pendências que antes pareciam impossíveis. Um olhar crítico ajuda a filtrar o que realmente importa.",
-      "amor": "Detalhes que você costuma notar podem fortalecer laços; compartilhe suas observações de forma gentil. Solteiros podem se sentir atraídos por alguém que demonstra organização e clareza de propósito.",
-      "trabalho": "A análise minuciosa traz reconhecimento; entregue relatórios bem estruturados e veja portas se abrindo. Evite sobrecarga: delegue tarefas que não exigem seu toque pessoal."
+      "geral": "Detalhes que antes passavam despercebidos agora se destacam, oferecendo clareza. Organize seu espaço interno e externo para ganhar fluidez.",
+      "amor": "Pequenos gestos de cuidado serão mais significativos que grandes declarações hoje.",
+      "trabalho": "A análise minuciosa será recompensada; entregue relatórios bem estruturados e evite multitarefas."
     },
     "libra": {
-      "geral": "O equilíbrio que você busca se manifesta em decisões que consideram tanto lógica quanto emoção. Hoje, a harmonia interna reflete-se em ambientes externos mais calmos.",
-      "amor": "Conversa aberta sobre expectativas fortalece o vínculo; quem está solteiro pode encontrar alguém em eventos culturais que compartilhem valores. Pequenos gestos de atenção farão diferença.",
-      "trabalho": "Parcerias profissionais ganham força; colaborar em projetos criativos trará resultados satisfatórios. Cuidado com a indecisão ao escolher entre duas oportunidades semelhantes."
+      "geral": "Equilíbrio é a palavra-chave; busque harmonia entre desejos pessoais e demandas externas. Um momento de pausa pode trazer insights valiosos.",
+      "amor": "Conversa franca sobre expectativas fortalecerá laços; evite suposições não verificadas.",
+      "trabalho": "Negociações avançam melhor quando você mantém a postura diplomática, mas firme nos limites."
     },
     "escorpiao": {
-      "geral": "Intensidade e introspecção caminham juntas hoje, revelando verdades que você costuma esconder até de si mesmo. Confie no seu instinto, mas verifique os fatos antes de agir.",
-      "amor": "A vulnerabilidade pode ser libertadora; compartilhe um medo ou desejo profundo com quem confia. Solteiros podem sentir uma atração forte por alguém que exala mistério, mas mantenha os pés no chão.",
-      "trabalho": "Investigações ou pesquisas detalhadas trarão insights valiosos. Evite confrontos diretos no escritório; canalize sua energia para projetos que exigem foco profundo."
+      "geral": "Intensidade emocional pode surgir, trazendo revelações sobre o que realmente importa. Canalize essa energia para algo criativo ou transformador.",
+      "amor": "A honestidade brutal pode ser libertadora; escolha o tom certo para não ferir.",
+      "trabalho": "Projetos que exigem investigação profunda ganham força; confie na sua intuição para detectar oportunidades ocultas."
     },
     "sagitario": {
-      "geral": "O espírito aventureiro de Sagitário está sedento por novas perspectivas, mas hoje a aventura pode ser interna, através de leituras ou reflexões. Abra-se para aprendizados inesperados.",
-      "amor": "Compartilhar uma visão de futuro pode aproximar ainda mais o parceiro; quem está solteiro pode encontrar alguém em cursos ou workshops. Evite prometer mudanças drásticas antes de consolidar bases sólidas.",
-      "trabalho": "Sua visão ampla ajuda a identificar oportunidades de expansão, mas atenção aos detalhes operacionais é crucial. Planeje um orçamento para projetos de longo prazo, evitando gastos impulsivos."
+      "geral": "O espírito aventureiro sente-se chamado a explorar novas perspectivas, mesmo que seja dentro da sua rotina. Permita-se sonhar, mas mantenha os pés no chão.",
+      "amor": "Um convite inesperado pode abrir caminhos divertidos; aceite com leveza.",
+      "trabalho": "Ideias inovadoras surgem, porém requerem planejamento antes de serem apresentadas ao time."
     },
     "capricornio": {
-      "geral": "A disciplina de Capricórnio está em alta, permitindo que você avance em metas de longo prazo com passos firmes. No entanto, permita um momento de pausa para recarregar a energia.",
-      "amor": "Mostre seu lado mais vulnerável ao parceiro; isso pode aprofundar a confiança mútua. Solteiros podem se sentir atraídos por alguém que compartilhe ambições semelhantes, mas lembre-se de equilibrar trabalho e vida pessoal.",
-      "trabalho": "Projetos que exigem planejamento estratégico recebem impulso; apresente suas ideias com dados concretos. Cuidado com a tendência de assumir tudo sozinho; delegar pode otimizar resultados."
+      "geral": "Disciplina e responsabilidade permanecem como alicerces, mas hoje é possível relaxar um pouco sem culpa. Reconheça seu progresso.",
+      "amor": "Demonstrar apreciação por pequenos esforços fortalece a relação; um toque de gratidão faz diferença.",
+      "trabalho": "Metas de longo prazo avançam com passos firmes; evite assumir tarefas que desviem foco do objetivo principal."
     },
     "aquario": {
-      "geral": "Sua criatividade flui livremente, trazendo ideias inovadoras que podem surpreender até você. Hoje, a chave é transformar essas faíscas em planos tangíveis.",
-      "amor": "Conexões intelectuais são o ponto forte; converse sobre temas que despertam sua curiosidade. Solteiros podem encontrar alguém em grupos de discussão ou causas sociais. Em casal, compartilhem um hobby novo.",
-      "trabalho": "Inovação será reconhecida; proponha soluções que desafiem o status quo. Evite dispersão: foque em um projeto de cada vez para garantir execução eficaz."
+      "geral": "A criatividade flui de maneira original, convidando a experimentar abordagens não convencionais. Esteja aberto a feedbacks inesperados.",
+      "amor": "Conversas sobre sonhos e projetos futuros criam conexão profunda; compartilhe sua visão sem medo.",
+      "trabalho": "Inovações propostas podem surpreender colegas; apresente-as de forma prática para facilitar a aceitação."
     },
     "peixes": {
-      "geral": "A sensibilidade de Peixes está em alta, permitindo que você capte emoções sutis ao seu redor. Use essa percepção para criar um ambiente mais acolhedor para si e para os outros.",
-      "amor": "Um gesto de empatia pode transformar a dinâmica do relacionamento; quem está solteiro pode sentir uma conexão profunda ao ajudar alguém. Seja honesto sobre seus limites para evitar desgastes emocionais.",
-      "trabalho": "Sua intuição guia decisões criativas; confie nos insights ao desenvolver projetos artísticos ou de comunicação. Cuidado com a tendência a se sobrecarregar; reserve tempo para recarregar as energias."
+      "geral": "Sensibilidade aguçada permite captar sutilezas ao seu redor; use isso para nutrir seu bem‑estar emocional. Meditação curta pode trazer clareza.",
+      "amor": "Um ato de empatia reforça o vínculo; escute mais do que tenta consertar.",
+      "trabalho": "Tarefas que envolvem cuidado e intuição são favorecidas; confie no seu instinto ao lidar com decisões delicadas."
     }
   }
 }
