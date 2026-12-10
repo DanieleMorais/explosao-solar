@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-08T21:27:29.991Z",
+ "quando": "2026-12-10T00:12:37.516Z",
  "sites": [
   {
    "site": "https://agenciafadamadrinha.com/",
@@ -136,9 +136,9 @@
   },
   {
    "site": "https://piscococinaybar.com/",
-   "enviadas": 0,
+   "enviadas": 11,
    "faltam": 0,
-   "no_mapa": 1014,
+   "no_mapa": 1025,
    "erro": null
   },
   {
@@ -166,7 +166,7 @@
    "site": "https://www.dinheironodiaadia.com/",
    "enviadas": 15,
    "faltam": 0,
-   "no_mapa": 912,
+   "no_mapa": 927,
    "erro": null
   }
  ]
