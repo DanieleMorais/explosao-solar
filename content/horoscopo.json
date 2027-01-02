@@ -1,66 +1,66 @@
 {
-  "data": "2027-01-01",
-  "dataFmt": "1 de janeiro de 2027",
+  "data": "2027-01-02",
+  "dataFmt": "2 de janeiro de 2027",
   "signos": {
     "aries": {
-      "geral": "Hoje a Lua em Touro traz uma sensação de estabilidade que contrabalança sua energia impulsiva. Aproveite para organizar aquela ideia que ficou no ar há semanas.",
-      "amor": "Se estiver em um relacionamento, um gesto simples pode reacender a conexão; solteiro, uma conversa inesperada pode abrir novos caminhos.",
-      "trabalho": "Sua iniciativa será reconhecida, mas é preciso alinhar expectativas com colegas para evitar mal-entendidos sobre prazos."
+      "geral": "A energia da manhã traz um impulso inesperado de coragem, mas a tarde pede cautela para não sobrecarregar. Aproveite o entusiasmo inicial para iniciar projetos, mas reserve um tempo para refletir antes de agir.",
+      "amor": "Um gesto simples pode reacender a conexão com quem você ama; evite discussões superficiais.",
+      "trabalho": "Sua iniciativa será notada, mas cuide para não assumir mais do que pode entregar hoje."
     },
     "touro": {
-      "geral": "A energia da manhã favorece a introspecção, enquanto a tarde pede ação prática. É um bom dia para transformar sonhos em planos concretos.",
-      "amor": "Parcerias ganham profundidade ao compartilharem projetos pessoais; quem está solteiro sente uma atração por quem demonstra propósito.",
-      "trabalho": "Finanças mostram sinais de melhora; revise contratos e evite gastos impulsivos, focando em investimentos de médio prazo."
+      "geral": "Hoje o foco está na estabilidade emocional; pequenas rotinas trazem conforto e clareza. Uma conversa sincera pode mudar sua perspectiva sobre um assunto pendente.",
+      "amor": "A vulnerabilidade será recompensada; compartilhe seus sentimentos sem medo de parecer vulnerável.",
+      "trabalho": "É um bom dia para organizar documentos e planejar metas de médio prazo; a disciplina será seu aliado."
     },
     "gemeos": {
-      "geral": "Mercúrio em quadratura com Saturno traz desafios na comunicação, mas também clareza sobre o que realmente importa. Respire antes de responder.",
-      "amor": "Conflitos menores podem surgir se houver falta de paciência; escutar realmente o outro pode transformar tensão em compreensão.",
-      "trabalho": "Projetos que exigem detalhes podem atrasar; delegar tarefas simples alivia a carga e mantém o ritmo produtivo."
+      "geral": "Sua curiosidade está em alta, mas há risco de dispersão. Priorize uma tarefa de cada vez para evitar frustração ao final do dia.",
+      "amor": "Um comentário inesperado pode abrir espaço para um novo romance ou aprofundar um vínculo existente.",
+      "trabalho": "Ideias criativas surgirão; canalize-as em propostas concretas para impressionar colegas."
     },
     "cancer": {
-      "geral": "A energia da água amplifica sua sensibilidade, permitindo perceber nuances que antes passavam despercebidas. Use isso a seu favor para curar feridas antigas.",
-      "amor": "Momentos de vulnerabilidade criam laços mais fortes; se estiver solteiro, abrir o coração pode atrair alguém que valoriza sua autenticidade.",
-      "trabalho": "Sua intuição orienta decisões financeiras; confie no instinto ao avaliar oportunidades, mas confirme os números antes de fechar acordos."
+      "geral": "A sensibilidade está afinada, permitindo perceber nuances nas relações. Reserve momentos de introspecção para recarregar as energias.",
+      "amor": "Um abraço ou palavra de apoio pode curar feridas antigas; mostre que está presente.",
+      "trabalho": "Concentre-se em tarefas que exigem empatia, como atendimento ao cliente ou trabalho em equipe; seu toque humano será valorizado."
     },
     "leao": {
-      "geral": "O Sol ainda brilha em sua casa, trazendo confiança, mas a influência de Marte pede cautela ao impor sua vontade. Equilíbrio será a chave.",
-      "amor": "Relacionamentos ganham brilho ao compartilharem aventuras; solteiro, seu carisma atrai olhares, mas escolha quem realmente vibra com sua energia.",
-      "trabalho": "Liderar projetos é natural, porém escutar a equipe evitará conflitos desnecessários. Pequenos ajustes podem gerar grandes resultados financeiros."
+      "geral": "A autoconfiança brilha, mas o ego pode atrapalhar. Use sua influência para inspirar, não para dominar.",
+      "amor": "Surpreenda quem você ama com um detalhe inesperado; gestos espontâneos aquecem o coração.",
+      "trabalho": "Projetos que exigem liderança terão boa aceitação; delegue responsabilidades para evitar sobrecarga."
     },
     "virgem": {
-      "geral": "Vênus em conjunção com Mercúrio favorece a análise detalhada, permitindo que você veja padrões ocultos. É um dia para organizar ideias e documentos.",
-      "amor": "Detalhes que antes passavam despercebidos ganham importância; mostre ao parceiro que você se importa com as pequenas coisas. Solteira, um elogio sincero pode abrir portas.",
-      "trabalho": "Sua capacidade de otimizar processos será notada; proponha melhorias e veja reconhecimento crescer, possivelmente com um bônus inesperado."
+      "geral": "Detalhes fogem ao seu olhar crítico, mas permita-se aceitar imperfeições. Uma pausa mental ajuda a manter a clareza.",
+      "amor": "Conversas honestas trazem alívio; evite críticas excessivas e foque em soluções conjuntas.",
+      "trabalho": "Organize seu espaço de trabalho; uma lista bem estruturada facilitará a conclusão das tarefas pendentes."
     },
     "libra": {
-      "geral": "A balança entre razão e emoção está em destaque; decisões importantes pedem tanto lógica quanto empatia. Confie no seu senso de justiça interno.",
-      "amor": "Conversas profundas fortalecem vínculos; se estiver solteiro, um encontro que envolva arte ou cultura pode despertar sentimentos duradouros.",
-      "trabalho": "Parcerias profissionais florescem quando você busca consenso. Negociações financeiras podem fechar com termos mais favoráveis se mantiver a postura diplomática."
+      "geral": "O equilíbrio interno será testado por decisões externas; confie no seu senso de justiça para guiar escolhas. Pequenos momentos de arte trazem serenidade.",
+      "amor": "Um diálogo aberto pode resolver mal-entendidos; escutar mais do que falar será benéfico.",
+      "trabalho": "Parcerias profissionais florescem; procure acordos que beneficiem todas as partes envolvidas."
     },
     "escorpiao": {
-      "geral": "Plutão em trígono com a Lua intensifica sua capacidade de transformação interna. É um bom momento para deixar para trás hábitos que não servem mais.",
-      "amor": "Intensidade emocional pode surgir; canalize essa energia para aprofundar a intimidade ou, se estiver solteiro, para entender o que realmente deseja de um parceiro.",
-      "trabalho": "Projetos que exigem investigação profunda avançam. Cuidado com rivalidades no ambiente; manter a discrição protege sua reputação e finanças."
+      "geral": "Intensidade emocional marca o dia; canalize essa energia para projetos criativos ou introspecção. Evite confrontos desnecessários.",
+      "amor": "A honestidade profunda pode aproximar ainda mais seu parceiro; compartilhe seus medos com confiança.",
+      "trabalho": "Investigações ou pesquisas dão frutos; siga sua intuição ao analisar dados confidenciais."
     },
     "sagitario": {
-      "geral": "Júpiter em sextil com Mercúrio estimula a expansão do pensamento, mas a prática ainda requer foco. Planeje metas realistas para evitar dispersão.",
-      "amor": "Aventure-se em novas experiências com quem você ama; solteiro, um passeio inesperado pode revelar alguém com quem você compartilha valores.",
-      "trabalho": "Oportunidades de aprendizado surgem, especialmente em cursos ou workshops. Investir em conhecimento agora pode trazer retorno financeiro nos próximos meses."
+      "geral": "O desejo de expansão está forte, mas é preciso planejar antes de embarcar em novas aventuras. Pequenos passos hoje constroem grandes jornadas.",
+      "amor": "Um convite inesperado pode abrir portas para novas experiências românticas; mantenha a mente aberta.",
+      "trabalho": "Viagens curtas ou cursos de atualização trazem motivação; aproveite para ampliar sua rede de contatos."
     },
     "capricornio": {
-      "geral": "Saturno reforça a disciplina, mas a presença de Vênus suaviza a rigidez, permitindo momentos de prazer sem culpa. Equilibre trabalho e descanso.",
-      "amor": "Compromissos assumidos ganham solidez; se estiver solteiro, a estabilidade que você demonstra atrai quem busca segurança emocional.",
-      "trabalho": "Metas de longo prazo avançam com passos concretos. Evite gastos supérfluos e concentre recursos em projetos que prometem retorno sustentável."
+      "geral": "Disciplina e responsabilidade guiam seu dia, mas permita um momento de relaxamento para evitar o esgotamento. Reconheça seu próprio esforço.",
+      "amor": "Mostre apreço pelos pequenos gestos do parceiro; a gratidão fortalece laços duradouros.",
+      "trabalho": "Metas de longo prazo avançam com passos consistentes; delegar tarefas menores liberará sua energia para decisões estratégicas."
     },
     "aquario": {
-      "geral": "Urano vibra com seu signo, trazendo insights inesperados que podem revolucionar sua rotina. Esteja aberto a mudanças que pareçam desconfortáveis à primeira vista.",
-      "amor": "Conexões intelectuais são o destaque; um debate estimulante pode virar faísca romântica. Solteira, compartilhe suas ideias e veja quem se alinha ao seu ritmo.",
-      "trabalho": "Inovações tecnológicas no seu setor demandam adaptação rápida; assumir um papel de liderança em projetos digitais pode impulsionar sua carreira e renda."
+      "geral": "Sua visão inovadora está em alta, mas o mundo pode demorar a acompanhar. Seja paciente ao apresentar ideias diferentes.",
+      "amor": "Conexões intelectuais podem evoluir para algo mais profundo; compartilhe seus sonhos e projetos futuros.",
+      "trabalho": "Projetos colaborativos prosperam; use sua capacidade de pensar fora da caixa para resolver desafios complexos."
     },
     "peixes": {
-      "geral": "Netuno amplifica sua criatividade, mas também pode gerar confusão mental. Priorize momentos de silêncio para filtrar o que realmente ressoa com você.",
-      "amor": "Sensibilidade aumenta, tornando gestos de carinho ainda mais significativos. Se estiver solteiro, um encontro artístico pode despertar emoções profundas.",
-      "trabalho": "Intuição guia decisões financeiras; siga sua intuição ao avaliar investimentos, mas valide com dados concretos para evitar surpresas desagradáveis."
+      "geral": "A intuição está afiada; confie nos pressentimentos ao lidar com situações ambíguas. Momentos de arte ou música recarregam seu espírito.",
+      "amor": "Um gesto sensível pode curar feridas antigas; demonstre empatia sem esperar reciprocidade imediata.",
+      "trabalho": "Atividades criativas ou que envolvam cuidado com os outros são favorecidas; siga seu coração ao escolher prioridades."
     }
   }
 }
